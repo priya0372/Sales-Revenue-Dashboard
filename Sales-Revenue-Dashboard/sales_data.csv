@@ -1,0 +1,11 @@
+﻿Date,Order ID,Product,Sales,Quantity,Region
+2026-01-05,1001,Widget A,250.00,5,North
+2026-01-12,1002,Widget B,150.00,3,South
+2026-02-08,1003,Widget C,320.00,8,East
+2026-02-20,1004,Widget A,270.00,6,West
+2026-03-10,1005,Widget B,180.00,4,North
+2026-03-15,1006,Widget C,410.00,10,South
+2026-04-01,1007,Widget A,220.00,4,East
+2026-04-18,1008,Widget B,190.00,5,West
+2026-05-05,1009,Widget C,360.00,9,North
+2026-05-22,1010,Widget A,300.00,7,South
